@@ -1,0 +1,11 @@
+filename,prediction,confidence
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_001.jpg,benign,0.798122
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_002.jpg,benign,0.996597
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_003.jpg,benign,0.999228
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_004.jpg,benign,0.863644
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_005.jpg,benign,0.999657
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_006.jpg,benign,0.999737
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_007.jpg,benign,0.994054
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_008.jpg,benign,0.842360
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_009.jpg,benign,0.999778
+C:\Users\anand\OneDrive\Desktop\Medical-ML\dataset\test\test_010.jpg,benign,0.769123
